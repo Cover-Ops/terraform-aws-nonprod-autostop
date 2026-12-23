@@ -94,4 +94,4 @@ What AWS will not let it do, and what the kit does instead. Every skip is writte
 | Global Aurora databases and anything else AWS refuses | The call fails, the run carries on with the rest, and the "run failed" alarm emails you with the AWS error in the log. |
 
 ## Support
-Open an issue on GitHub. Want Coverops engineers to apply it for you? ₹14,999 + GST per kit, or the fee back if it doesn't apply cleanly: marketplace.coverops.dev.
+Open an issue on GitHub. Want Coverops engineers to apply it for you? ₹19,999 + GST per kit, or the fee back if it doesn't apply cleanly: marketplace.coverops.dev.
